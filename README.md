@@ -31,13 +31,26 @@
 
 ---
 
-<h2 align="center">💻 Tech Stack:</h2>
+<p align="left"><img src="https://img.shields.io/badge/TOOLBOX-2d333b?style=for-the-badge&labelColor=2d333b" alt="TOOLBOX" /></p>
+
+<hr>
 
 <div align="center">
 
-![Python](https://img.shields.io/badge/python-0A84FF?style=for-the-badge&logo=python&logoColor=white&labelColor=101116) ![JavaScript](https://img.shields.io/badge/javascript-0A84FF?style=for-the-badge&logo=javascript&logoColor=white&labelColor=101116) ![HTML5](https://img.shields.io/badge/html5-0A84FF?style=for-the-badge&logo=html5&logoColor=white&labelColor=101116) ![CSS3](https://img.shields.io/badge/css3-0A84FF?style=for-the-badge&logo=css3&logoColor=white&labelColor=101116) ![Flask](https://img.shields.io/badge/flask-0A84FF?style=for-the-badge&logo=flask&logoColor=white&labelColor=101116) ![Streamlit](https://img.shields.io/badge/Streamlit-0A84FF?style=for-the-badge&logo=streamlit&logoColor=white&labelColor=101116) ![OpenAI](https://img.shields.io/badge/OpenAI-0A84FF?style=for-the-badge&logo=openai&logoColor=white&labelColor=101116) ![Ollama](https://img.shields.io/badge/Ollama-0A84FF?style=for-the-badge&logo=ollama&logoColor=white&labelColor=101116) ![faster-whisper](https://img.shields.io/badge/faster--whisper-0A84FF?style=for-the-badge&labelColor=101116) ![Git](https://img.shields.io/badge/git-0A84FF?style=for-the-badge&logo=git&logoColor=white&labelColor=101116) ![GitHub](https://img.shields.io/badge/github-0A84FF?style=for-the-badge&logo=github&logoColor=white&labelColor=101116) ![VS Code](https://img.shields.io/badge/Visual%20Studio%20Code-0A84FF?style=for-the-badge&logo=visual-studio-code&logoColor=white&labelColor=101116) ![Vercel](https://img.shields.io/badge/vercel-0A84FF?style=for-the-badge&logo=vercel&logoColor=white&labelColor=101116)
+<h3>Languages</h3>
+<img src="https://go-skill-icons.vercel.app/api/icons?i=py,js,html,css" alt="Python, JavaScript, HTML5, CSS3" />
+
+<h3>Backend &amp; Tools</h3>
+<img src="https://go-skill-icons.vercel.app/api/icons?i=flask,streamlit,git,github,vscode" alt="Flask, Streamlit, Git, GitHub, VS Code" />
+
+<h3>AI &amp; Infrastructure</h3>
+<img src="https://go-skill-icons.vercel.app/api/icons?i=chatgpt,ollama,ai,vercel" alt="OpenAI, Ollama, AI, Vercel" />
 
 </div>
+
+**Security &amp; engineering practice:** password strength analysis · entropy scoring · breach lookups · classical encryption · input validation · secure API design
+
+**AI &amp; research interests:** applied LLMs · local vs. cloud inference (Ollama / OpenAI) · speech-to-text with Whisper · video summarization · NLP · prompt engineering
 
 ---
 
