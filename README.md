@@ -37,20 +37,20 @@
 
 <div align="center">
 
-<h3>Languages</h3>
-<img src="https://go-skill-icons.vercel.app/api/icons?i=py,js,html,css" alt="Python, JavaScript, HTML5, CSS3" />
+<h3>Security</h3>
+<img src="https://go-skill-icons.vercel.app/api/icons?i=linux,docker,bash,jwt,wireshark,burpsuite" alt="Linux, Docker, Bash, JWT, Wireshark, Burp Suite" />
 
-<h3>Backend &amp; Tools</h3>
-<img src="https://go-skill-icons.vercel.app/api/icons?i=flask,streamlit,git,github,vscode" alt="Flask, Streamlit, Git, GitHub, VS Code" />
+<h3>Web &amp; UI</h3>
+<img src="https://go-skill-icons.vercel.app/api/icons?i=html,css,js,react,flask,fastapi,sqlite,postman" alt="HTML5, CSS3, JavaScript, React, Flask, FastAPI, SQLite, Postman" />
 
-<h3>AI &amp; Infrastructure</h3>
-<img src="https://go-skill-icons.vercel.app/api/icons?i=chatgpt,ollama,ai,vercel" alt="OpenAI, Ollama, AI, Vercel" />
+<h3>AI &amp; Automation</h3>
+<img src="https://go-skill-icons.vercel.app/api/icons?i=python,opencv,sklearn,ai" alt="Python, OpenCV, scikit-learn, AI and OCR" />
 
 </div>
 
-**Security &amp; engineering practice:** password strength analysis · entropy scoring · breach lookups · classical encryption · input validation · secure API design
+**Security &amp; engineering practice:** password audit · breach checks · web app security · encryption · access control · digital forensics · threat modeling · network recon
 
-**AI &amp; research interests:** applied LLMs · local vs. cloud inference (Ollama / OpenAI) · speech-to-text with Whisper · video summarization · NLP · prompt engineering
+**AI &amp; automation:** image analysis · OCR with Tesseract · scikit-learn · random forest · automation pipelines · REST APIs
 
 ---
 
