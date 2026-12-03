@@ -62,7 +62,7 @@
 | Project | What it does | Built with |
 | :--- | :--- | :--- |
 | **[AI Video Summarizer](https://github.com/koyelkar24/summarization_dashboard)** | Turns a YouTube URL or uploaded video into a transcript, AI summary, smart chapters, and a chat-with-video study assistant. | Python · Streamlit · faster-whisper · Ollama / OpenAI |
-| **[Password Analyzer](https://github.com/koyelkar24/passwordAnalyser)** | Scores password strength with zxcvbn and entropy checks, plus known-breach lookups. | Python · Flask · zxcvbn |
+| **[Password Analyzer](https://github.com/koyelkar24/passwordAnalyser)** | Scores password strength with zxcvbn and entropy checks, plus known-breach lookups. [Live demo ↗](https://password-analyser-ten.vercel.app) | Python · Flask · zxcvbn |
 | **[QuantumCrypt](https://github.com/koyelkar24/text_encryption)** | A Streamlit playground for passphrase-based text encryption and Base64 encoding. | Python · Streamlit |
 
 ---
