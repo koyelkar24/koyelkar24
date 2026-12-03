@@ -75,8 +75,8 @@ A few things I've built recently — from AI video intelligence to practical sec
 
 | | |
 | :---: | :---: |
-| ![](https://github-readme-stats.vercel.app/api?username=koyelkar24&theme=tokyonight&hide_border=true&include_all_commits=false&count_private=false) | ![](https://streak-stats.demolab.com?user=koyelkar24&theme=tokyonight&hide_border=true) |
-| ![](https://github-readme-stats.vercel.app/api/top-langs/?username=koyelkar24&theme=tokyonight&hide_border=true&include_all_commits=false&count_private=false&layout=compact) | |
+| ![GitHub stats](https://github-readme-stats.vercel.app/api?username=koyelkar24&theme=tokyonight&hide_border=true&include_all_commits=false&count_private=false) | ![Contribution streak](https://streak-stats.demolab.com?user=koyelkar24&theme=tokyonight&hide_border=true) |
+| ![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=koyelkar24&theme=tokyonight&hide_border=true&include_all_commits=false&count_private=false&layout=compact) | |
 
 </div>
 
