@@ -20,6 +20,8 @@
 
 <div align="center">
 
+📍 Based in **Kolkata, India**<br>
+🎓 B.Sc. Cyber Security · **GNIT Kolkata**<br>
 🔭 I'm currently building **AI-powered applications** and **security tools**<br>
 👯 I'm looking to collaborate on **Python, AI, and open-source projects**<br>
 🤝 I'm looking for help with **production-grade AI deployments**<br>
