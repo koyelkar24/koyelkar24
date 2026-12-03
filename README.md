@@ -59,6 +59,8 @@
 
 <h2 align="center">🚀 Featured Projects</h2>
 
+A few things I've built recently — from AI video intelligence to practical security tooling.
+
 | Project | What it does | Built with |
 | :--- | :--- | :--- |
 | **[AI Video Summarizer](https://github.com/koyelkar24/summarization_dashboard)** | Turns a YouTube URL or uploaded video into a transcript, AI summary, smart chapters, and a chat-with-video study assistant. | Python · Streamlit · faster-whisper · Ollama / OpenAI |
