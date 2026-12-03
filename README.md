@@ -90,8 +90,6 @@ A few things I've built recently — from AI video intelligence to practical sec
 
 </div>
 
-
-
 ---
 
 <h2 align="center">✍️ Dev Quote</h2>
