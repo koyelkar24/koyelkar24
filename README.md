@@ -86,7 +86,7 @@ A few things I've built recently — from AI video intelligence to practical sec
 
 <div align="center">
 
-![](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=koyelkar24&theme=tokyonight)
+![GitHub profile summary](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=koyelkar24&theme=tokyonight)
 
 </div>
 
@@ -98,6 +98,6 @@ A few things I've built recently — from AI video intelligence to practical sec
 
 <div align="center">
 
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
+![Developer quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
 
 </div>
