@@ -25,6 +25,7 @@
 🔭 I'm currently building **AI-powered applications** and **security tools**<br>
 👯 I'm looking to collaborate on **Python, AI, and open-source projects**<br>
 🤝 I'm looking for help with **production-grade AI deployments**<br>
+💼 Open to **internships, freelance work, and open-source collaboration**<br>
 🌱 I'm currently learning **applied LLMs, system design, and cloud deployment**<br>
 💬 Ask me about **Python, Streamlit, Flask, and practical security projects**<br>
 ⚡ Fun fact: **I built an app that summarizes long videos so you don't have to watch them.**
