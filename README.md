@@ -104,4 +104,6 @@ Have an idea or a role in mind? [Let's talk ↗](mailto:kar351191@gmail.com)
 
 <div align="center">
 <sub>Thanks for stopping by — always happy to talk Python, AI, and security.</sub>
+<br>
+<sub>Last updated: December 2026</sub>
 </div>
