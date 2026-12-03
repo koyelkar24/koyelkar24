@@ -67,6 +67,8 @@ A few things I've built recently — from AI video intelligence to practical sec
 | **[Password Analyzer](https://github.com/koyelkar24/passwordAnalyser)** | Scores password strength with zxcvbn and entropy checks, plus known-breach lookups. [Live demo ↗](https://password-analyser-ten.vercel.app) | Python · Flask · zxcvbn |
 | **[QuantumCrypt](https://github.com/koyelkar24/text_encryption)** | A Streamlit playground for passphrase-based text encryption and Base64 encoding. | Python · Streamlit |
 
+Have an idea or a role in mind? [Let's talk ↗](mailto:kar351191@gmail.com)
+
 ---
 
 <h2 align="center">📊 GitHub Stats:</h2>
