@@ -101,3 +101,7 @@ Have an idea or a role in mind? [Let's talk ↗](mailto:kar351191@gmail.com)
 ![Developer quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
 
 </div>
+
+<div align="center">
+<sub>Thanks for stopping by — always happy to talk Python, AI, and security.</sub>
+</div>
