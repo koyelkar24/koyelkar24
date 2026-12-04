@@ -250,6 +250,9 @@ const rank = calculateRank({
   followers: user.followers,
 });
 const streak = streakStats(days);
+const activeDays = days.filter((day) => day.count > 0).length;
+const mostActive = days.reduce((best, day) => (day.count > best.count ? day : best), days[0]);
+const averagePerDay = (totalContributions / days.length).toFixed(1);
 const repoByName = new Map(repos.map((repo) => [repo.name, repo]));
 const project = (name, fallbackStars, fallbackTech) => {
   const repo = repoByName.get(name);
@@ -260,8 +263,9 @@ const projectA = project("summarization_dashboard", 1, "Python · Streamlit");
 const projectB = project("passwordAnalyser", 1, "Python · Flask");
 const projectC = project("text_encryption", 1, "Python · Streamlit");
 
-const title = "Koyel Kar's GitHub dashboard";
-const description = `GitHub dashboard for ${user.name ?? LOGIN}: ${fmt(stars)} stars, ${fmt(user.public_repos)} repositories, ${fmt(totalContributions)} contributions, ${fmt(user.followers)} followers, and a ${rank.level} profile rank.`;
+const displayName = "Koyel Kar";
+const title = `${displayName}'s GitHub dashboard`;
+const description = `GitHub dashboard for ${displayName}: ${fmt(stars)} stars, ${fmt(user.public_repos)} repositories, ${fmt(totalContributions)} contributions, ${fmt(user.followers)} followers, and a ${rank.level} profile rank.`;
 
 const pills = [
   ["Python", "#3776AB"],
@@ -451,6 +455,12 @@ const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1022" v
   <text x="112" y="650" font-size="11" font-weight="700" fill="${COLORS.green}">${esc(streak.current)} days</text>
   <text x="190" y="650" font-size="11" fill="${COLORS.muted}">Longest streak</text>
   <text x="282" y="650" font-size="11" font-weight="700" fill="${COLORS.green}">${esc(streak.longest)} days</text>
+  <text x="24" y="690" font-size="11" fill="${COLORS.muted}">Most active day</text>
+  <text x="130" y="690" font-size="11" font-weight="600" fill="${COLORS.text}">${esc(dayLabel(mostActive.date))} · ${esc(mostActive.count)} contributions</text>
+  <text x="24" y="712" font-size="11" fill="${COLORS.muted}">Average per day</text>
+  <text x="130" y="712" font-size="11" font-weight="700" fill="${COLORS.green}">${esc(averagePerDay)}</text>
+  <text x="210" y="712" font-size="11" fill="${COLORS.muted}">Active days</text>
+  <text x="290" y="712" font-size="11" font-weight="700" fill="${COLORS.green}">${esc(activeDays)}</text>
 
   <!-- Featured projects -->
   ${card(536, 424, 364, 320)}
