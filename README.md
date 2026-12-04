@@ -1,109 +1,100 @@
 <div align="center">
 
-<img src="assets/profile-name-blue.svg" alt="Koyel Kar — currently building AI-powered applications and security tools" width="100%">
+# KOYEL KAR
 
-</div>
+### Cybersecurity student · Python developer · Kolkata, India
 
-<h2 align="center">🌐 Socials:</h2>
+**Curious by nature. Security-minded by design.**  
+I build practical AI and security tools, and learn by taking systems apart, understanding them, and making them better.
 
-<div align="center">
+[Portfolio](https://portfolio-k-wine.vercel.app/) · [GitHub](https://github.com/koyelkar24) · [LinkedIn](https://www.linkedin.com/in/koyel-kar-6937a1326) · [Resume](https://portfolio-k-wine.vercel.app/Koyel_Kar_Resume_Improved.pdf) · [Email](mailto:kar351191@gmail.com)
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-CONNECT-0A84FF?logo=linkedin&logoColor=white&labelColor=101116&style=for-the-badge)](https://www.linkedin.com/in/koyel-kar-6937a1326) [![Instagram](https://img.shields.io/badge/Instagram-FOLLOW-0A84FF?logo=instagram&logoColor=white&labelColor=101116&style=for-the-badge)](https://www.instagram.com/koyelkar/) [![Facebook](https://img.shields.io/badge/Facebook-FOLLOW-0A84FF?logo=facebook&logoColor=white&labelColor=101116&style=for-the-badge)](https://www.facebook.com/share/1EkWuJV4dd/) [![GitHub](https://img.shields.io/badge/GitHub-FOLLOW-0A84FF?logo=github&logoColor=white&labelColor=101116&style=for-the-badge)](https://github.com/koyelkar24) [![Portfolio](https://img.shields.io/badge/Portfolio-VISIT-0A84FF?logo=vercel&logoColor=white&labelColor=101116&style=for-the-badge)](https://portfolio-k-wine.vercel.app) [![Email](https://img.shields.io/badge/Email-CONTACT-0A84FF?logo=gmail&logoColor=white&labelColor=101116&style=for-the-badge)](mailto:kar351191@gmail.com) [![Resume](https://img.shields.io/badge/Resume-VIEW-0A84FF?logo=adobeacrobatreader&logoColor=white&labelColor=101116&style=for-the-badge)](https://portfolio-k-wine.vercel.app/Koyel_Kar_Resume_Improved.pdf)
-
-[![Profile views](https://komarev.com/ghpvc/?username=koyelkar24&label=Profile%20views&color=0A84FF&style=for-the-badge)](https://github.com/koyelkar24)
-
-</div>
-
----
-
-<h2 align="center">💫 About Me:</h2>
-
-<div align="center">
-
-📍 Based in **Kolkata, India**<br>
-🎓 B.Sc. Cyber Security · **GNIT Kolkata**<br>
-🔭 I'm currently building **AI-powered applications** and **security tools**<br>
-👯 I'm looking to collaborate on **Python, AI, and open-source projects**<br>
-🤝 I'm looking for help with **production-grade AI deployments**<br>
-💼 Open to **internships, freelance work, and open-source collaboration**<br>
-🌱 I'm currently learning **applied LLMs, system design, and cloud deployment**<br>
-💬 Ask me about **Python, Streamlit, Flask, and practical security projects**<br>
-⚡ Fun fact: **I built an app that summarizes long videos so you don't have to watch them.**
+![Profile views](https://komarev.com/ghpvc/?username=koyelkar24&label=PROFILE%20VIEWS&color=0A84FF&style=flat&labelColor=0d1117)
+![Followers](https://img.shields.io/github/followers/koyelkar24?label=FOLLOWERS&style=flat&color=0A84FF&labelColor=0d1117)
 
 </div>
 
 ---
 
-<p align="left"><img src="https://img.shields.io/badge/TOOLBOX-2d333b?style=for-the-badge&labelColor=2d333b" alt="TOOLBOX" /></p>
+## 01 / About
 
-<hr>
-
-<div align="center">
-
-<h3>Security</h3>
-<img src="https://go-skill-icons.vercel.app/api/icons?i=linux,docker,bash,jwt,wireshark,burpsuite" alt="Linux, Docker, Bash, JWT, Wireshark, Burp Suite" />
-
-<h3>Web &amp; UI</h3>
-<img src="https://go-skill-icons.vercel.app/api/icons?i=html,css,js,react,flask,fastapi,sqlite,postman" alt="HTML5, CSS3, JavaScript, React, Flask, FastAPI, SQLite, Postman" />
-
-<h3>AI &amp; Automation</h3>
-<img src="https://go-skill-icons.vercel.app/api/icons?i=python,opencv,sklearn,ai" alt="Python, OpenCV, scikit-learn, AI and OCR" />
-
-</div>
-
-**Security &amp; engineering practice:** password audit · breach checks · web app security · encryption · access control · digital forensics · threat modeling · network recon
-
-**AI &amp; automation:** image analysis · OCR with Tesseract · scikit-learn · random forest · automation pipelines · REST APIs
+```text
+Currently studying   B.Sc. Cyber Security · Guru Nanak Institute of Technology, Kolkata
+Exploring            Web security, applied AI, and secure software
+Building             AI Video Summarizer, Password Analyzer, QuantumCrypt
+Open to              Security, AI, and web development collaborations
+Off-screen           Turning long videos into short summaries so you don't have to watch them
+```
 
 ---
 
-<h2 align="center">🚀 Featured Projects</h2>
-
-A few things I've built recently — from AI video intelligence to practical security tooling.
-
-| Project | What it does | Built with |
-| :--- | :--- | :--- |
-| **[AI Video Summarizer](https://github.com/koyelkar24/summarization_dashboard)** | Turns a YouTube URL or uploaded video into a transcript, AI summary, smart chapters, and a chat-with-video study assistant. | Python · Streamlit · faster-whisper · Ollama / OpenAI |
-| **[Password Analyzer](https://github.com/koyelkar24/passwordAnalyser)** | Scores password strength with zxcvbn and entropy checks, plus known-breach lookups. [Live demo ↗](https://password-analyser-ten.vercel.app) | Python · Flask · zxcvbn |
-| **[QuantumCrypt](https://github.com/koyelkar24/text_encryption)** | A Streamlit playground for passphrase-based text encryption and Base64 encoding. | Python · Streamlit |
-
-Have an idea or a role in mind? [Let's talk ↗](mailto:kar351191@gmail.com)
-
----
-
-<h2 align="center">📊 GitHub Stats:</h2>
+## 02 / Toolkit
 
 <div align="center">
 
-| | |
-| :---: | :---: |
-| ![GitHub stats](https://github-readme-stats.vercel.app/api?username=koyelkar24&theme=tokyonight&hide_border=true&include_all_commits=false&count_private=false) | ![Contribution streak](https://streak-stats.demolab.com?user=koyelkar24&theme=tokyonight&hide_border=true) |
-| ![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=koyelkar24&theme=tokyonight&hide_border=true&include_all_commits=false&count_private=false&layout=compact) | |
+<sub>**LANGUAGES**</sub><br/>
+![Python, JavaScript, HTML, CSS](https://go-skill-icons.vercel.app/api/icons?i=python,js,html,css)<br/>
+`Python` · `JavaScript` · `HTML5` · `CSS3`
+
+<br/>
+
+<sub>**SECURITY & SYSTEMS**</sub><br/>
+![Linux, Docker, Bash, JWT, Wireshark, Burp Suite](https://go-skill-icons.vercel.app/api/icons?i=linux,docker,bash,jwt,wireshark,burpsuite)<br/>
+`Linux` · `Docker` · `Bash` · `JWT` · `Wireshark` · `Burp Suite`
+
+<br/>
+
+<sub>**WEB & UI**</sub><br/>
+![React, Flask, FastAPI, SQLite, Postman](https://go-skill-icons.vercel.app/api/icons?i=react,flask,fastapi,sqlite,postman)<br/>
+`React` · `Flask` · `FastAPI` · `SQLite` · `Postman`
+
+<br/>
+
+<sub>**AI & AUTOMATION**</sub><br/>
+![OpenCV, scikit-learn, OCR](https://go-skill-icons.vercel.app/api/icons?i=opencv,sklearn,ai)<br/>
+`OpenCV` · `scikit-learn` · `Tesseract (OCR)`
+
+</div>
+
+<details>
+<summary><sub>Where each stack came from</sub></summary>
+
+- **AI & automation:** `Python` + `Streamlit` (AI Video Summarizer, QuantumCrypt) · `faster-whisper` + `yt-dlp` + `ffmpeg` (AI Video Summarizer) · `Ollama` / `OpenAI` (AI Video Summarizer) · `OpenCV` + `scikit-learn` + `Tesseract` (coursework and experiments)
+- **Security & systems:** `Flask` + `zxcvbn` (Password Analyzer) · `Linux` + `Docker` + `Bash` (security practice) · `JWT` + `Wireshark` + `Burp Suite` (web security practice)
+- **Web & UI:** `HTML5` + `CSS3` + `JavaScript` (portfolio) · `React` (frontend fundamentals) · `FastAPI` + `SQLite` + `Postman` (API practice)
+- **Infra & tools:** `Git` + `GitHub` + `Vercel` (version control and deployment)
+
+</details>
+
+---
+
+## 03 / GitHub activity
+
+<div align="center">
+
+<!--
+  These SVGs are rendered by .github/workflows/update-cards.yml every 3 hours and
+  committed to profile/, so the numbers track the live contribution graph instead
+  of a third-party image cache. Edit the design in the workflow / scripts, not here.
+-->
+
+<img height="175" src="./profile/stats.svg" alt="GitHub stats" />
+<img height="175" src="./profile/top-langs.svg" alt="Most used languages" />
+
+<br/>
+
+![GitHub streak](./profile/streak.svg)
 
 </div>
 
 ---
 
-<h2 align="center">📈 GitHub Summary</h2>
+## 04 / Find me
 
 <div align="center">
 
-![GitHub profile summary](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=koyelkar24&theme=tokyonight)
+[Portfolio](https://portfolio-k-wine.vercel.app/) · [GitHub](https://github.com/koyelkar24) · [LinkedIn](https://www.linkedin.com/in/koyel-kar-6937a1326) · [Instagram](https://www.instagram.com/koyelkar/) · [Facebook](https://www.facebook.com/share/1EkWuJV4dd/) · [Email](mailto:kar351191@gmail.com)
 
-</div>
+<sub>More projects: [github.com/koyelkar24](https://github.com/koyelkar24) · [Resume](https://portfolio-k-wine.vercel.app/Koyel_Kar_Resume_Improved.pdf)</sub>
 
----
-
-<h2 align="center">✍️ Dev Quote</h2>
-
-<div align="center">
-
-![Developer quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
-
-</div>
-
-<div align="center">
-<sub>Thanks for stopping by — always happy to talk Python, AI, and security.</sub>
-<br>
-<sub>Last updated: December 2026</sub>
 </div>

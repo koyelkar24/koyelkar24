@@ -1,0 +1,45 @@
+name: Update profile cards
+
+# Renders profile/stats.svg, profile/top-langs.svg and profile/streak.svg from
+# live GitHub data, then commits them. Nothing here depends on a third-party
+# image host, so the cards cannot freeze on an old snapshot or 503.
+on:
+  schedule:
+    - cron: "0 */3 * * *" # every 3 hours (UTC)
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/**"
+      - ".github/workflows/update-cards.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-profile-cards
+  cancel-in-progress: true
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 22
+
+      - name: Render cards
+        run: node scripts/generate-cards.mjs
+        env:
+          GITHUB_LOGIN: koyelkar24
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Commit refreshed cards
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add profile/*.svg
+          git commit -m "chore: refresh profile cards [skip ci]" || exit 0
+          git push

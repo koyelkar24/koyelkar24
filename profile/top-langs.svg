@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="495" height="195" viewBox="0 0 495 195" role="img" aria-label="Most Used Languages">
+  <title>Most Used Languages</title>
+  <style>
+    text { font-family: 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; }
+    .title { font-size: 18px; font-weight: 600; fill: #38BDF8; }
+    .label { font-size: 14px; font-weight: 600; fill: #e2e8f0; }
+    .value { font-size: 14px; font-weight: 700; fill: #e2e8f0; }
+    .grade { font-size: 22px; font-weight: 700; fill: #0A84FF; }
+  </style>
+  <rect x="0.5" y="0.5" width="494" height="194" rx="4.5" fill="#0d1117" stroke="#0A84FF"/>
+  <text class="title" x="25" y="35">Most Used Languages</text>
+  <g clip-path="url(#barClip)">
+  <rect x="25.00" y="60" width="181.96" height="8" fill="#663399"/>
+  <rect x="206.96" y="60" width="128.57" height="8" fill="#f1e05a"/>
+  <rect x="335.53" y="60" width="72.32" height="8" fill="#e34c26"/>
+  <rect x="407.85" y="60" width="62.15" height="8" fill="#3572A5"/>
+  </g>
+  <defs><clipPath id="barClip"><rect x="25" y="60" width="445" height="8" rx="4"/></clipPath></defs>
+  <circle cx="30" cy="96" r="5" fill="#663399"/>
+  <text class="label" x="43" y="100" style="font-size:12.5px">CSS 40.89%</text>
+  <circle cx="255" cy="96" r="5" fill="#f1e05a"/>
+  <text class="label" x="268" y="100" style="font-size:12.5px">JavaScript 28.89%</text>
+  <circle cx="30" cy="120" r="5" fill="#e34c26"/>
+  <text class="label" x="43" y="124" style="font-size:12.5px">HTML 16.25%</text>
+  <circle cx="255" cy="120" r="5" fill="#3572A5"/>
+  <text class="label" x="268" y="124" style="font-size:12.5px">Python 13.97%</text>
+</svg>
