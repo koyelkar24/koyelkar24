@@ -14,7 +14,7 @@
   <text class="value" x="300" y="70">7</text>
   <g transform="translate(25 84) scale(0.66)" fill="none" stroke="#0A84FF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><polyline points="12 7 12 12 15.5 14"/></g>
   <text class="label" x="50" y="95">Total Commits (last year):</text>
-  <text class="value" x="300" y="95">404</text>
+  <text class="value" x="300" y="95">403</text>
   <g transform="translate(25 109) scale(0.66)" fill="none" stroke="#0A84FF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="18" r="3"/><circle cx="6" cy="6" r="3"/><path d="M13 6h3a2 2 0 0 1 2 2v7"/><line x1="6" y1="9" x2="6" y2="21"/></g>
   <text class="label" x="50" y="120">Total PRs:</text>
   <text class="value" x="300" y="120">2</text>
@@ -23,7 +23,7 @@
   <text class="value" x="300" y="145">0</text>
   <g transform="translate(25 159) scale(0.66)" fill="none" stroke="#0A84FF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></g>
   <text class="label" x="50" y="170">Repos contributed to:</text>
-  <text class="value" x="300" y="170">8</text>
+  <text class="value" x="300" y="170">12</text>
   <circle cx="400" cy="98" r="39" fill="none" stroke="#1f2937" stroke-width="5"/>
   <circle cx="400" cy="98" r="39" fill="none" stroke="#38BDF8" stroke-width="5"
           stroke-linecap="round" pathLength="100" stroke-dasharray="18.8 100"
