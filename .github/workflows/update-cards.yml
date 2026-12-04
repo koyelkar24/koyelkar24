@@ -1,8 +1,8 @@
-name: Update profile cards
+name: Update profile dashboard
 
-# Renders profile/stats.svg, profile/top-langs.svg and profile/streak.svg from
-# live GitHub data, then commits them. Nothing here depends on a third-party
-# image host, so the cards cannot freeze on an old snapshot or 503.
+# Renders profile/dashboard.svg from live GitHub data, then commits it. Nothing
+# here depends on a third-party image host, so the dashboard cannot freeze on an
+# old snapshot or 503.
 on:
   schedule:
     - cron: "0 */3 * * *" # every 3 hours (UTC)
@@ -30,16 +30,16 @@ jobs:
         with:
           node-version: 22
 
-      - name: Render cards
-        run: node scripts/generate-cards.mjs
+      - name: Render dashboard
+        run: node scripts/generate-dashboard.mjs
         env:
           GITHUB_LOGIN: koyelkar24
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
-      - name: Commit refreshed cards
+      - name: Commit refreshed dashboard
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add profile/*.svg
-          git commit -m "chore: refresh profile cards [skip ci]" || exit 0
+          git commit -m "chore: refresh profile dashboard [skip ci]" || exit 0
           git push
