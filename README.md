@@ -41,12 +41,17 @@ Also built: **NETRAKSHA** (AI-assisted identity verification for Smart India Hac
 
 ## Technical Toolkit
 
-| Area | Tools & concepts |
-| :--- | :--- |
-| **Security** | Password auditing · Breach checks · Web application security · Encryption · Access control · Digital forensics · Threat modeling · Network reconnaissance |
-| **Engineering** | Python · C/C++ · JavaScript · React · Flask · FastAPI · REST APIs · SQL · SQLite · Tailwind CSS |
-| **AI & Automation** | OpenCV · OCR · Tesseract · scikit-learn · Random Forest · Automation pipelines |
-| **Environment** | Linux · Kali Linux · Docker · Git · GitHub · VS Code |
+**Security**  
+Password auditing · Breach checks · Web application security · Encryption · Access control · Digital forensics · Threat modeling · Network reconnaissance
+
+**Engineering**  
+Python · C/C++ · JavaScript · React · Flask · FastAPI · REST APIs · SQL · SQLite · Tailwind CSS
+
+**AI & Automation**  
+OpenCV · OCR · Tesseract · scikit-learn · Random Forest · Automation pipelines
+
+**Environment**  
+Linux · Kali Linux · Docker · Git · GitHub · VS Code
 
 ---
 
