@@ -45,3 +45,7 @@ Hey! I'm **Koyel Kar** — a Cyber Security undergraduate at **Guru Nanak Instit
 <div align="center">
   <img src="./profile/activity.svg" width="100%" alt="GitHub activity" />
 </div>
+
+<div align="center">
+<sub><a href="https://portfolio-k-wine.vercel.app/">Portfolio</a> · <a href="https://portfolio-k-wine.vercel.app/Koyel_Kar_Resume_Improved.pdf">Resume</a> · <a href="https://www.linkedin.com/in/koyel-kar-6937a1326">LinkedIn</a> · <a href="mailto:kar351191@gmail.com">Email</a></sub>
+</div>
