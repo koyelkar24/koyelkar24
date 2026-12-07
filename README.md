@@ -1,3 +1,5 @@
+<img src="./assets/hero-name.svg" width="100%" alt="Koyel Kar — Cyber Security undergraduate at GNIT Kolkata" />
+
 <img src="./assets/section-whoami.svg" width="100%" alt="WhoamI" />
 
 Hey! I'm **Koyel Kar** — a Cyber Security undergraduate at **Guru Nanak Institute of Technology (MAKAUT), Kolkata**. I like working where **security, software engineering, and applied AI** meet: understanding a problem, building the system, testing the edges, and polishing the experience.
