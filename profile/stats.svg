@@ -14,7 +14,7 @@
       <text x="330" y="64" font-size="13.5" font-weight="700" fill="#e6edf3" text-anchor="end">7</text>
       <g transform="translate(24, 73) scale(0.85)" fill="none" stroke="#38bdf8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M2 12h6M16 12h6"/></g>
       <text x="52" y="89" font-size="13.5" fill="#e6edf3">Total Commits (last year):</text>
-      <text x="330" y="89" font-size="13.5" font-weight="700" fill="#e6edf3" text-anchor="end">486</text>
+      <text x="330" y="89" font-size="13.5" font-weight="700" fill="#e6edf3" text-anchor="end">489</text>
       <g transform="translate(24, 98) scale(0.85)" fill="none" stroke="#38bdf8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="18" r="3"/><circle cx="6" cy="6" r="3"/><path d="M6 9v12M18 15V9a3 3 0 0 0-3-3H9"/></g>
       <text x="52" y="114" font-size="13.5" fill="#e6edf3">Total PRs:</text>
       <text x="330" y="114" font-size="13.5" font-weight="700" fill="#e6edf3" text-anchor="end">2</text>
@@ -23,7 +23,7 @@
       <text x="330" y="139" font-size="13.5" font-weight="700" fill="#e6edf3" text-anchor="end">0</text>
       <g transform="translate(24, 148) scale(0.85)" fill="none" stroke="#38bdf8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></g>
       <text x="52" y="164" font-size="13.5" fill="#e6edf3">Contributed to (last year):</text>
-      <text x="330" y="164" font-size="13.5" font-weight="700" fill="#e6edf3" text-anchor="end">11</text>
+      <text x="330" y="164" font-size="13.5" font-weight="700" fill="#e6edf3" text-anchor="end">5</text>
   <circle cx="408" cy="108" r="62" fill="none" stroke="url(#ringGrad)" stroke-width="3"/>
   <circle cx="408" cy="108" r="54" fill="#0d1117" stroke="#1f2937"/>
   <g transform="translate(387, 87) scale(1.75)">

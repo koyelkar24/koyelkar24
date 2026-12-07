@@ -13,7 +13,7 @@
   <line x1="300" y1="30" x2="300" y2="220" stroke="#1f2937"/>
   <line x1="600" y1="30" x2="600" y2="220" stroke="#1f2937"/>
 
-  <text x="150" y="140" text-anchor="middle" font-size="52" font-weight="700" fill="url(#blueGrad)">514</text>
+  <text x="150" y="140" text-anchor="middle" font-size="52" font-weight="700" fill="url(#blueGrad)">515</text>
   <text x="150" y="190" text-anchor="middle" font-size="18" fill="#2dd4bf">Total Contributions</text>
   <text x="150" y="218" text-anchor="middle" font-size="14" fill="#22d3ee">2024 – Present</text>
 
