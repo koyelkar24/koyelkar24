@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="44" viewBox="0 0 900 44" role="img" aria-label="Toolbox">
+  <rect x="0.5" y="4.5" width="132" height="35" rx="6" fill="#0d1117" stroke="#30363d"/>
+  <text x="16" y="28" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#e6edf3" letter-spacing="0.6">TOOLBOX</text>
+  <line x1="144" y1="22" x2="900" y2="22" stroke="#30363d" stroke-width="1"/>
+</svg>

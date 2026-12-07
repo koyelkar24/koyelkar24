@@ -1,70 +1,47 @@
+<img src="./assets/section-whoami.svg" width="100%" alt="WhoamI" />
+
+Hey! I'm **Koyel Kar** — a Cyber Security undergraduate at **Guru Nanak Institute of Technology (MAKAUT), Kolkata**. I like working where **security, software engineering, and applied AI** meet: understanding a problem, building the system, testing the edges, and polishing the experience.
+
+- 🛡️ **Security:** password auditing, breach analysis, web application security, encryption, access control, digital forensics, and secure-by-design development.
+- ⚙️ **Engineering:** full-stack applications, REST APIs, React/Flask/FastAPI, SQL/SQLite, Tailwind CSS, and clean implementation.
+- 🤖 **Applied AI:** AI-assisted video learning, LLM integrations (Ollama, Gemini), OCR, image analysis, and automation pipelines.
+- 🔬 **Research & learning:** cryptography, classical ciphers, threat modeling, secure-by-design workflows, and production-grade AI systems.
+- 🌱 **Currently:** building AI-assisted learning and security tools; exploring application security and threat modeling.
+- 🤝 **Open to:** internships, open-source collaboration, and projects in cybersecurity, full-stack development, or applied AI.
+
+> **My approach:** build things that are useful, make their limitations clear, and keep improving them.
+
+<img src="./assets/section-toolbox.svg" width="100%" alt="Toolbox" />
+
 <div align="center">
 
-# Koyel Kar
+**Languages**<br/>
+<img src="./assets/toolbox-languages.svg" alt="Python, JavaScript, HTML, CSS, C, and C++" />
 
-**Cybersecurity Student · Python Developer**
+**Frontend & Backend**<br/>
+<img src="./assets/toolbox-stack.svg" alt="React, Flask, FastAPI, Tailwind CSS, SQLite, and MySQL" />
 
-*Building secure, practical software at the intersection of security and AI.*
-
-Kolkata, India · [Portfolio](https://portfolio-k-wine.vercel.app/) · [Resume](https://portfolio-k-wine.vercel.app/Koyel_Kar_Resume_Improved.pdf) · [LinkedIn](https://www.linkedin.com/in/koyel-kar-6937a1326) · [GitHub](https://github.com/koyelkar24) · [Email](mailto:kar351191@gmail.com)
+**Data, AI & Infrastructure**<br/>
+<img src="./assets/toolbox-data.svg" alt="scikit-learn, OpenCV, Linux, Docker, Git, GitHub, VS Code, and Vercel" />
 
 </div>
 
----
+**Security & engineering practice:** password auditing · breach checks · web application security · encryption · access control · digital forensics · threat modeling · network reconnaissance · JWT/bcrypt · secure-by-design workflows.
 
-## About
+**AI & research interests:** applied AI · LLM integration (Ollama, Gemini) · OCR and image analysis · scikit-learn · Random Forest · automation pipelines · production-grade AI systems.
 
-I’m a cyber security undergraduate at **Guru Nanak Institute of Technology (MAKAUT)**, Kolkata, focused on the intersection of security and software. I build tools that make complex workflows simpler—from AI-assisted video learning to password auditing and cryptography—and I care about clean implementation, structured thinking, and outcomes that hold up in practice.
-
-My work spans **application security, AI-assisted tooling, and full-stack development**. I’m currently deepening my understanding of threat modeling, secure-by-design workflows, and production-grade AI systems.
-
----
-
-## Selected Work
-
-**[AI Video Summarizer](https://github.com/koyelkar24/summarization_dashboard)** · `Python` `Streamlit` `Whisper` `Ollama`  
-Turns long videos into transcripts, concise summaries, smart chapters, Q&A, and study materials.
-
-**[Password Analyzer](https://github.com/koyelkar24/passwordAnalyser)** · [Live](https://password-analyser-ten.vercel.app) · `Python` `Flask` `zxcvbn`  
-Evaluates password strength, explains weak patterns, estimates cracking time, and checks breach exposure.
-
-**[Career Assistant](https://github.com/koyelkar24/Career-Assistant)** · `React` `JavaScript` `AI`  
-A career workspace for resume reviews, ATS scoring, job search, interview practice, and application tracking.
-
-**[Text Encryption Tool](https://github.com/koyelkar24/text_encryption)** · `Python` `Tkinter` `Cryptography`  
-A desktop app for experimenting with classical and modern approaches to text encryption.
-
-Also built: **NETRAKSHA** (AI-assisted identity verification for Smart India Hackathon), **SOC Forensics Lab**, **Deepfake Image Tampering Detector**, and **Secure Vault System**.  
-[View the full portfolio →](https://portfolio-k-wine.vercel.app/)
-
----
-
-## Technical Toolkit
-
-**Security**  
-Password auditing · Breach checks · Web application security · Encryption · Access control · Digital forensics · Threat modeling · Network reconnaissance
-
-**Engineering**  
-Python · C/C++ · JavaScript · React · Flask · FastAPI · REST APIs · SQL · SQLite · Tailwind CSS
-
-**AI & Automation**  
-OpenCV · OCR · Tesseract · scikit-learn · Random Forest · Automation pipelines
-
-**Environment**  
-Linux · Kali Linux · Docker · Git · GitHub · VS Code
-
----
-
-## Background
-
-**B.Sc. in Cyber Security** — Guru Nanak Institute of Technology (MAKAUT), Kolkata · 2024–Present
-
-**Currently:** building AI-assisted learning and security tools; exploring application security, threat modeling, and secure-by-design workflows.
-
----
+<img src="./assets/section-activity.svg" width="100%" alt="Activity" />
 
 <div align="center">
-<sub>Open to internships, collaborations, and conversations about secure software.</sub>
-<br/>
-<sub><i>Build with intent. Secure by design.</i></sub>
+  <img src="./profile/stats.svg" width="48%" alt="Koyel Kar's GitHub stats" />
+  &nbsp;
+  <img src="./profile/top-langs.svg" width="48%" alt="Most used languages" />
+</div>
+
+<div align="center">
+  <img src="./profile/streak.svg" width="100%" alt="Contribution streak" />
+</div>
+
+<div align="center">
+  <img src="./profile/activity.svg" width="100%" alt="GitHub activity" />
 </div>
