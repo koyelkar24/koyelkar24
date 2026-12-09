@@ -9,17 +9,17 @@
   
   <circle cx="28" cy="86" r="4" fill="#a855f7"/>
   <text x="40" y="90" font-size="13" fill="#e6edf3">CSS</text>
-  <text x="220" y="90" font-size="12" fill="#94a3b8" text-anchor="end">39.93%</text>
+  <text x="220" y="90" font-size="12" fill="#94a3b8" text-anchor="end">39.69%</text>
   <circle cx="28" cy="114" r="4" fill="#facc15"/>
   <text x="40" y="118" font-size="13" fill="#e6edf3">JavaScript</text>
-  <text x="220" y="118" font-size="12" fill="#94a3b8" text-anchor="end">29.88%</text>
+  <text x="220" y="118" font-size="12" fill="#94a3b8" text-anchor="end">29.70%</text>
   <circle cx="28" cy="142" r="4" fill="#f97316"/>
   <text x="40" y="146" font-size="13" fill="#e6edf3">HTML</text>
-  <text x="220" y="146" font-size="12" fill="#94a3b8" text-anchor="end">15.92%</text>
+  <text x="220" y="146" font-size="12" fill="#94a3b8" text-anchor="end">15.82%</text>
   
   <circle cx="252" cy="86" r="4" fill="#38bdf8"/>
   <text x="264" y="90" font-size="13" fill="#e6edf3">Python</text>
-  <text x="456" y="90" font-size="12" fill="#94a3b8" text-anchor="end">14.11%</text>
+  <text x="456" y="90" font-size="12" fill="#94a3b8" text-anchor="end">14.63%</text>
   <circle cx="252" cy="114" r="4" fill="#60a5fa"/>
   <text x="264" y="118" font-size="13" fill="#e6edf3">Dockerfile</text>
   <text x="456" y="118" font-size="12" fill="#94a3b8" text-anchor="end">0.16%</text>
