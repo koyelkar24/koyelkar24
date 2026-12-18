@@ -21,10 +21,16 @@ Hey! I'm **Koyel Kar** — a Cyber Security undergraduate at **Guru Nanak Instit
 <img src="./assets/toolbox-languages.svg" alt="Python, JavaScript, HTML, CSS, C, and C++" />
 
 **Frontend & Backend**<br/>
-<img src="./assets/toolbox-stack.svg" alt="React, Flask, FastAPI, Tailwind CSS, SQLite, and MySQL" />
+<img src="./assets/toolbox-stack.svg" alt="React, Vite, Tailwind CSS, FastAPI, Flask, SQLAlchemy, and Pydantic" />
 
-**Data, AI & Infrastructure**<br/>
-<img src="./assets/toolbox-data.svg" alt="scikit-learn, OpenCV, Linux, Docker, Git, GitHub, VS Code, and Vercel" />
+**Data & AI**<br/>
+<img src="./assets/toolbox-data.svg" alt="scikit-learn, OpenCV, Tesseract, MediaPipe, InsightFace, ONNX Runtime, and Gemini" />
+
+**Databases & Infrastructure**<br/>
+<img src="./assets/toolbox-databases.svg" alt="PostgreSQL, Supabase, SQLite, MySQL, Docker, Railway, and Vercel" />
+
+**Tools & Testing**<br/>
+<img src="./assets/toolbox-tools.svg" alt="Linux, Git, GitHub, GitHub Actions, VS Code, and pytest" />
 
 </div>
 
