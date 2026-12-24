@@ -22,9 +22,9 @@
     <path d="M12 11c-1.5 2-2.5 3-2.5 5a2.5 2.5 0 0 0 5 0c0-1.5-1-2.5-2.5-5z" fill="#facc15"/>
   </g>
   <circle cx="450" cy="110" r="54" fill="none" stroke="url(#streakRing)" stroke-width="4"/>
-  <text x="450" y="122" text-anchor="middle" font-size="34" font-weight="700" fill="#a855f7">72</text>
+  <text x="450" y="122" text-anchor="middle" font-size="34" font-weight="700" fill="#a855f7">0</text>
   <text x="450" y="190" text-anchor="middle" font-size="18" fill="#2dd4bf">Current Streak</text>
-  <text x="450" y="218" text-anchor="middle" font-size="14" fill="#22d3ee">Oct 12 – Dec 22</text>
+  <text x="450" y="218" text-anchor="middle" font-size="14" fill="#22d3ee">Dec 23 – Dec 22</text>
 
   <text x="750" y="140" text-anchor="middle" font-size="52" font-weight="700" fill="url(#blueGrad)">72</text>
   <text x="750" y="190" text-anchor="middle" font-size="18" fill="#2dd4bf">Longest Streak</text>
